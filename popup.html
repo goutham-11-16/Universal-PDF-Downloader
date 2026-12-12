@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Universal PDF Downloader</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="Logo" class="logo" />
+        <div>
+          <h1>Universal PDF Downloader</h1>
+          <p id="pageInfo" class="page-info">Scanning current page...</p>
+        </div>
+      </div>
+      <button id="rescanBtn" class="btn btn-icon" type="button" title="Rescan page">
+        &#x21bb;
+      </button>
+    </header>
+
+    <div id="toolbar" class="toolbar hidden">
+      <span id="summaryText" class="summary">0 PDFs found</span>
+      <button id="downloadAllBtn" class="btn btn-primary btn-sm" type="button">
+        Load &amp; Download All
+      </button>
+    </div>
+
+    <div id="statusMsg" class="empty hidden"></div>
+    <ul id="itemsList" class="items-list"></ul>
+
+    <footer class="footer">
+      Waits for 100% full PDF load &amp; <code>%%EOF</code> verification before saving.
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
